@@ -1,0 +1,75 @@
+** Drc report for /home/user/9dof-parallel-robot-ros2/hardware/pcb_robot/fab/platform_2/platform_2.kicad_pcb **
+** Created on 2026-12-03 13:44:54 **
+
+** Found 20 DRC violations **
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(155.9482 mm, 218.5274 mm): PCB Text 'leg8' on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(202.7292 mm, 121.2576 mm): PCB Text 'leg7' on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(204.8396 mm, 174.6148 mm): PCB Text 'leg9' on F.Silkscreen
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(216.9092 mm, 146.2601 mm): Footprint SP0-1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(207.6659 mm, 174.0883 mm): Footprint SP31
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(211.8441 mm, 173.3099 mm): Footprint SP3-1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(209.8213 mm, 121.9416 mm): Footprint SP1-1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(214.2870 mm, 142.9155 mm): Footprint SP01
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(157.1250 mm, 130.0000 mm): Footprint SP5-1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(164.1250 mm, 150.0000 mm): Footprint SP4-1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(157.1250 mm, 170.0000 mm): Footprint SP6-1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(159.8750 mm, 150.0000 mm): Footprint SP41
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(163.0010 mm, 217.5160 mm): Footprint SP2-1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(158.7940 mm, 218.1193 mm): Footprint SP21
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(205.5909 mm, 121.5336 mm): Footprint SP11
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(155.9415 mm, 225.5255 mm): Line on Edge.Cuts
+    @(155.9482 mm, 218.5274 mm): PCB Text 'leg8' on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(164.5988 mm, 162.0458 mm): Line on Edge.Cuts
+    @(162.0000 mm, 162.0000 mm): PCB Text 'ball cup' on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(200.7558 mm, 122.2082 mm): Line on Edge.Cuts
+    @(202.7292 mm, 121.2576 mm): PCB Text 'leg7' on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(202.7835 mm, 173.8115 mm): Line on Edge.Cuts
+    @(204.8396 mm, 174.6148 mm): PCB Text 'leg9' on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(210.3999 mm, 139.9272 mm): Line on Edge.Cuts
+    @(212.5132 mm, 140.6529 mm): PCB Text 'leg6' on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

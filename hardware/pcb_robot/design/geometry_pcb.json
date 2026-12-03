@@ -1,0 +1,106 @@
+{
+ "R_s": 98.0,
+ "h_s": 35.2,
+ "c": 31.7,
+ "l": 155.3,
+ "r_p": 69.0,
+ "tab_drop": 8,
+ "home_z": 193.4,
+ "crank_range_deg": 70,
+ "m_platforms": 0.15,
+ "payload": 0.2,
+ "grasp_moment_Nmm": 150.0,
+ "side_force": 2.0,
+ "legs": [
+  {
+   "name": "leg1",
+   "platform": 1,
+   "psi_deg": 90,
+   "phi_deg": 110.4,
+   "e": 0.0,
+   "side": -1,
+   "branch": -1,
+   "yaw_deg": 18.7
+  },
+  {
+   "name": "leg2",
+   "platform": 1,
+   "psi_deg": 135,
+   "phi_deg": 131.7,
+   "e": 0.0,
+   "side": -1,
+   "branch": -1,
+   "yaw_deg": -14.2
+  },
+  {
+   "name": "leg3",
+   "platform": 1,
+   "psi_deg": 165,
+   "phi_deg": 171.1,
+   "e": 0.0,
+   "side": -1,
+   "branch": -1,
+   "yaw_deg": 18.5
+  },
+  {
+   "name": "leg4",
+   "platform": 1,
+   "psi_deg": 195,
+   "phi_deg": 185.0,
+   "e": 0.0,
+   "side": -1,
+   "branch": -1,
+   "yaw_deg": 38.8
+  },
+  {
+   "name": "leg5",
+   "platform": 1,
+   "psi_deg": 225,
+   "phi_deg": 220.9,
+   "e": 0.0,
+   "side": -1,
+   "branch": -1,
+   "yaw_deg": 56.3
+  },
+  {
+   "name": "leg6",
+   "platform": 2,
+   "psi_deg": 15,
+   "phi_deg": 0.9,
+   "e": 0.0,
+   "side": -1,
+   "branch": -1,
+   "yaw_deg": 16.9
+  },
+  {
+   "name": "leg7",
+   "platform": 2,
+   "psi_deg": 45,
+   "phi_deg": 23.7,
+   "e": 0.0,
+   "side": -1,
+   "branch": -1,
+   "yaw_deg": 43.6
+  },
+  {
+   "name": "leg8",
+   "platform": 2,
+   "psi_deg": 270,
+   "phi_deg": 283.7,
+   "e": 0.0,
+   "side": -1,
+   "branch": -1,
+   "yaw_deg": 49.0
+  },
+  {
+   "name": "leg9",
+   "platform": 2,
+   "psi_deg": 315,
+   "phi_deg": 340.8,
+   "e": 0.0,
+   "side": 1,
+   "branch": -1,
+   "yaw_deg": -25.4
+  }
+ ]
+}

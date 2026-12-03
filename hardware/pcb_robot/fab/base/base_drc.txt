@@ -1,0 +1,823 @@
+** Drc report for /home/user/9dof-parallel-robot-ros2/hardware/pcb_robot/fab/base/base.kicad_pcb **
+** Created on 2026-12-03 13:44:48 **
+
+** Found 258 DRC violations **
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(148.0000 mm, 168.0700 mm): Reference 'C11'
+    @(150.0000 mm, 167.0000 mm): PCB Text '12 V  STS3215 x9' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(142.0000 mm, 168.0700 mm): Reference 'C12'
+    @(150.0000 mm, 167.0000 mm): PCB Text '12 V  STS3215 x9' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(51.8961 mm, 68.3409 mm): Reference 'J12'
+    @(51.8290 mm, 67.2430 mm): PCB Text 'V' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(51.8290 mm, 67.2430 mm): PCB Text 'V' on F.Silkscreen
+    @(46.7790 mm, 67.5619 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(49.3336 mm, 67.3956 mm): PCB Text 'S' on F.Silkscreen
+    @(46.7790 mm, 67.5619 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(46.7790 mm, 67.5619 mm): Line on F.Silkscreen
+    @(54.3243 mm, 67.0904 mm): PCB Text 'G' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(130.0937 mm, 51.2611 mm): PCB Text 'V' on F.Silkscreen
+    @(127.4942 mm, 46.9199 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(128.8136 mm, 49.1137 mm): PCB Text 'S' on F.Silkscreen
+    @(127.4942 mm, 46.9199 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(203.6631 mm, 31.1967 mm): PCB Text 'S' on F.Silkscreen
+    @(202.8328 mm, 28.7751 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(204.4646 mm, 33.5648 mm): PCB Text 'V' on F.Silkscreen
+    @(202.8328 mm, 28.7751 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(205.2661 mm, 35.9328 mm): PCB Text 'G' on F.Silkscreen
+    @(202.8328 mm, 28.7751 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(131.3738 mm, 53.4085 mm): PCB Text 'G' on F.Silkscreen
+    @(127.4942 mm, 46.9199 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(150.0000 mm, 162.0000 mm): PCB Text '9-DoF PCB PARALLEL ROBOT  5RSS-S-4...' on F.Silkscreen
+    @(155.2627 mm, 163.0225 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(150.0000 mm, 162.0000 mm): PCB Text '9-DoF PCB PARALLEL ROBOT  5RSS-S-4...' on F.Silkscreen
+    @(155.2627 mm, 161.9775 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(10.4156 mm, 139.3870 mm): PCB Text 'G' on F.Silkscreen
+    @(5.9587 mm, 145.4936 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(7.4625 mm, 143.4218 mm): PCB Text 'S' on F.Silkscreen
+    @(5.9587 mm, 145.4936 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(8.9390 mm, 141.4044 mm): PCB Text 'V' on F.Silkscreen
+    @(5.9587 mm, 145.4936 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(114.1634 mm, 293.0359 mm): PCB Text 'S' on F.Silkscreen
+    @(116.1020 mm, 294.7079 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(112.2766 mm, 291.3958 mm): PCB Text 'V' on F.Silkscreen
+    @(116.1020 mm, 294.7079 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(112.2766 mm, 291.3958 mm): PCB Text 'V' on F.Silkscreen
+    @(112.9983 mm, 290.5656 mm): Reference 'J17'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(110.3898 mm, 289.7557 mm): PCB Text 'G' on F.Silkscreen
+    @(116.1020 mm, 294.7079 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(150.0000 mm, 162.0000 mm): PCB Text '9-DoF PCB PARALLEL ROBOT  5RSS-S-4...' on F.Silkscreen
+    @(133.2500 mm, 161.7000 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(150.0000 mm, 162.0000 mm): PCB Text '9-DoF PCB PARALLEL ROBOT  5RSS-S-4...' on F.Silkscreen
+    @(133.7000 mm, 161.2500 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(150.0000 mm, 162.0000 mm): PCB Text '9-DoF PCB PARALLEL ROBOT  5RSS-S-4...' on F.Silkscreen
+    @(146.4400 mm, 164.0000 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(150.0000 mm, 162.0000 mm): PCB Text '9-DoF PCB PARALLEL ROBOT  5RSS-S-4...' on F.Silkscreen
+    @(140.4400 mm, 164.0000 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(150.0000 mm, 162.0000 mm): PCB Text '9-DoF PCB PARALLEL ROBOT  5RSS-S-4...' on F.Silkscreen
+    @(139.7500 mm, 163.0000 mm): Reference 'SW2'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(150.0000 mm, 162.0000 mm): PCB Text '9-DoF PCB PARALLEL ROBOT  5RSS-S-4...' on F.Silkscreen
+    @(138.7500 mm, 161.7000 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(150.0000 mm, 162.0000 mm): PCB Text '9-DoF PCB PARALLEL ROBOT  5RSS-S-4...' on F.Silkscreen
+    @(138.3000 mm, 161.2500 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(23.8283 mm, 228.1118 mm): PCB Text 'G' on F.Silkscreen
+    @(25.3195 mm, 235.5233 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(24.3182 mm, 230.5634 mm): PCB Text 'V' on F.Silkscreen
+    @(25.3195 mm, 235.5233 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(25.3195 mm, 235.5233 mm): Line on F.Silkscreen
+    @(24.8081 mm, 233.0149 mm): PCB Text 'S' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(150.0000 mm, 162.0000 mm): PCB Text '9-DoF PCB PARALLEL ROBOT  5RSS-S-4...' on F.Silkscreen
+    @(155.5000 mm, 161.0700 mm): Reference 'R6'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(277.1684 mm, 172.1305 mm): PCB Text 'S' on F.Silkscreen
+    @(279.3364 mm, 170.7692 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(275.0459 mm, 173.4516 mm): PCB Text 'V' on F.Silkscreen
+    @(274.4647 mm, 172.5177 mm): Reference 'J15'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(275.0459 mm, 173.4516 mm): PCB Text 'V' on F.Silkscreen
+    @(279.3364 mm, 170.7692 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(276.7182 mm, 84.6076 mm): PCB Text 'G' on F.Silkscreen
+    @(276.8929 mm, 77.0497 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(276.7793 mm, 82.1084 mm): PCB Text 'V' on F.Silkscreen
+    @(276.8929 mm, 77.0497 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(276.8404 mm, 79.6091 mm): PCB Text 'S' on F.Silkscreen
+    @(276.8929 mm, 77.0497 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(272.9235 mm, 174.7727 mm): PCB Text 'G' on F.Silkscreen
+    @(279.3364 mm, 170.7692 mm): Line on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(79.6881 mm, 63.9623 mm): Line on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(261.3394 mm, 179.6274 mm): Line on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(207.3473 mm, 48.3194 mm): Line on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(102.3436 mm, 280.1111 mm): Line on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(19.3530 mm, 130.5619 mm): Line on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(23.3598 mm, 215.5603 mm): Line on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(261.3794 mm, 123.2991 mm): Line on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(221.5521 mm, 202.6768 mm): Line on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(40.3257 mm, 182.8403 mm): Line on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(136.0052 mm, 65.0837 mm): Line on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(76.0724 mm, 235.4164 mm): Line on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(152.5164 mm, 35.4178 mm): Line on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(156.1935 mm, 263.5865 mm): Line on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(227.3582 mm, 65.9961 mm): Line on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(276.5789 mm, 214.7156 mm): Line on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(274.4159 mm, 96.9551 mm): Line on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(39.9970 mm, 117.8597 mm): Line on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(66.8233 mm, 68.3296 mm): Line on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(150.0000 mm, 162.0000 mm): PCB Text '9-DoF PCB PARALLEL ROBOT  5RSS-S-4...' on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(150.0000 mm, 167.0000 mm): PCB Text '12 V  STS3215 x9' on F.Silkscreen
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(56.4017 mm, 208.4225 mm): Footprint SP16-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(279.9173 mm, 84.6858 mm): Footprint J16
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(240.7170 mm, 92.4054 mm): Footprint SP2410
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(262.8125 mm, 220.1748 mm): Footprint SP3510
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(107.7649 mm, 46.6139 mm): Footprint SP710
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(261.3869 mm, 216.1711 mm): Footprint SP35-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(111.6570 mm, 268.5970 mm): Footprint SP29-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(243.0325 mm, 151.2096 mm): Footprint SP20-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(192.1343 mm, 49.5361 mm): Footprint SP111
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(46.9383 mm, 150.1008 mm): Footprint SP12-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(174.1373 mm, 55.6278 mm): Footprint SP011
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(161.0000 mm, 171.0000 mm): Footprint DZ1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(144.1974 mm, 271.7087 mm): Footprint SP30-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(109.9411 mm, 50.2645 mm): Footprint SP7-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(148.5000 mm, 152.0000 mm): Footprint LED1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(114.8645 mm, 271.3852 mm): Footprint SP2910
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(240.6131 mm, 96.6541 mm): Footprint SP24-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(168.5000 mm, 137.5000 mm): Footprint C9
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(279.2636 mm, 151.0377 mm): Footprint SP2311
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(61.6139 mm, 234.5069 mm): Footprint SP18-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(183.6060 mm, 24.3403 mm): Footprint SP310
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(41.7004 mm, 84.6939 mm): Footprint SP11-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(31.6061 mm, 138.8793 mm): Footprint SP13-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(145.0000 mm, 136.0000 mm): Footprint U1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(168.5000 mm, 188.0000 mm): Footprint J1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(16.3030 mm, 72.8100 mm): Footprint MH2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(261.3869 mm, 216.1711 mm): Footprint SP35-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(107.2412 mm, 82.8417 mm): Footprint SP4-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(156.0000 mm, 128.0000 mm): Footprint D2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(265.6151 mm, 137.1531 mm): Footprint SP22-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(252.4639 mm, 191.1123 mm): Footprint SP33-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(241.2630 mm, 70.0620 mm): Footprint SP26-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(141.0000 mm, 187.5000 mm): Footprint C2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(137.0000 mm, 169.5000 mm): Footprint R13
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(227.1900 mm, 16.3030 mm): Footprint MH1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(260.2573 mm, 70.5263 mm): Footprint SP27-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(137.5000 mm, 136.0000 mm): Footprint R4
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(31.2282 mm, 171.5659 mm): Footprint SP14-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(243.4878 mm, 222.5447 mm): Footprint SP34-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(56.4017 mm, 208.4225 mm): Footprint SP16-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(148.0000 mm, 164.0000 mm): Footprint U3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(142.0000 mm, 130.5000 mm): Footprint C4
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(253.8895 mm, 195.1161 mm): Footprint SP3311
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(28.7181 mm, 174.9955 mm): Footprint SP1410
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(69.4107 mm, 102.0345 mm): Footprint SP8-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(151.0000 mm, 176.5000 mm): Footprint D1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(91.4447 mm, 56.3427 mm): Footprint SP611
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(235.9904 mm, 201.4897 mm): Footprint SP3210
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(174.1373 mm, 55.6278 mm): Footprint SP010
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(243.4878 mm, 222.5447 mm): Footprint SP34-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(275.6554 mm, 153.2836 mm): Footprint SP23-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(283.6970 mm, 227.1900 mm): Footprint MH4
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(234.5648 mm, 197.4859 mm): Footprint SP32-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(244.9135 mm, 226.5484 mm): Footprint SP3410
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(148.5000 mm, 147.5000 mm): Footprint R9
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(127.3296 mm, 257.0457 mm): Footprint SP2810
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(240.6131 mm, 96.6541 mm): Footprint SP24-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(156.0000 mm, 171.0000 mm): Footprint R1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(38.6028 mm, 216.3131 mm): Footprint SP1710
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(192.1343 mm, 49.5361 mm): Footprint SP110
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(107.2412 mm, 82.8417 mm): Footprint SP4-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(146.5000 mm, 130.5000 mm): Footprint C3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(15.8960 mm, 160.3444 mm): Footprint SP15-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(153.5000 mm, 187.5000 mm): Footprint C1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(131.7323 mm, 286.0481 mm): Footprint SP31-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(260.3612 mm, 66.2775 mm): Footprint SP2711
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(253.0728 mm, 167.3400 mm): Footprint SP21-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(168.0000 mm, 124.0000 mm): Footprint U5
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(61.6139 mm, 234.5069 mm): Footprint SP18-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(145.0000 mm, 158.5000 mm): Footprint R12
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(164.5000 mm, 137.5000 mm): Footprint R5
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(114.8645 mm, 271.3852 mm): Footprint SP2911
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(259.7113 mm, 92.8696 mm): Footprint SP2510
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(64.0087 mm, 83.3294 mm): Footprint SP911
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(144.1974 mm, 271.7087 mm): Footprint SP30-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(136.5000 mm, 143.0000 mm): Footprint C7
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(137.0000 mm, 174.5000 mm): Footprint R14
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(175.4999 mm, 59.6534 mm): Footprint SP0-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(241.3669 mm, 65.8133 mm): Footprint SP2610
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(193.4969 mm, 53.5618 mm): Footprint SP1-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(37.4584 mm, 84.9533 mm): Footprint SP1110
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(170.0000 mm, 116.5000 mm): Footprint R10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(43.8150 mm, 242.3975 mm): Footprint SP1910
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(252.4639 mm, 191.1123 mm): Footprint SP33-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(147.4049 mm, 274.4969 mm): Footprint SP3011
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(72.8100 mm, 283.6970 mm): Footprint MH3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(57.2345 mm, 212.5901 mm): Footprint SP1610
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(275.6554 mm, 153.2836 mm): Footprint SP23-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(184.9686 mm, 28.3660 mm): Footprint SP3-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(166.9716 mm, 34.4576 mm): Footprint SP2-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(42.9822 mm, 238.2298 mm): Footprint SP19-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(29.0960 mm, 142.3088 mm): Footprint SP1311
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(148.0000 mm, 169.5000 mm): Footprint C11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(42.8604 mm, 103.6584 mm): Footprint SP10-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(37.7700 mm, 212.1455 mm): Footprint SP17-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(31.6061 mm, 138.8793 mm): Footprint SP13-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(38.6183 mm, 103.9179 mm): Footprint SP1011
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(253.0728 mm, 167.3400 mm): Footprint SP21-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(184.9686 mm, 28.3660 mm): Footprint SP3-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(241.2630 mm, 70.0620 mm): Footprint SP26-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(269.2232 mm, 134.9073 mm): Footprint SP2211
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(13.3859 mm, 163.7740 mm): Footprint SP1511
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(193.4969 mm, 53.5618 mm): Footprint SP1-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(244.9135 mm, 226.5484 mm): Footprint SP3411
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(124.1221 mm, 254.2575 mm): Footprint SP28-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(172.5000 mm, 137.5000 mm): Footprint C8
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(108.2904 mm, 292.1707 mm): Footprint J17
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(41.7004 mm, 84.6939 mm): Footprint SP11-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(54.1290 mm, 63.8963 mm): Footprint J12
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(235.9904 mm, 201.4897 mm): Footprint SP3211
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(62.4467 mm, 238.6745 mm): Footprint SP1810
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(105.0650 mm, 79.1911 mm): Footprint SP410
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(139.5000 mm, 143.0000 mm): Footprint C6
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(37.4584 mm, 84.9533 mm): Footprint SP1111
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(107.7649 mm, 46.6139 mm): Footprint SP711
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(269.2232 mm, 134.9073 mm): Footprint SP2210
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(20.6904 mm, 228.7389 mm): Footprint J14
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(13.3859 mm, 163.7740 mm): Footprint SP1510
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(256.6809 mm, 165.0942 mm): Footprint SP2111
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(259.6074 mm, 97.1183 mm): Footprint SP25-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(131.7323 mm, 286.0481 mm): Footprint SP31-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(260.2573 mm, 70.5263 mm): Footprint SP27-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(279.2636 mm, 151.0377 mm): Footprint SP2310
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(175.4999 mm, 59.6534 mm): Footprint SP0-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(43.8150 mm, 242.3975 mm): Footprint SP1911
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(170.0000 mm, 129.0000 mm): Footprint R11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(241.3669 mm, 65.8133 mm): Footprint SP2611
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(46.9383 mm, 150.1008 mm): Footprint SP12-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(68.2508 mm, 83.0700 mm): Footprint SP9-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(134.9398 mm, 288.8364 mm): Footprint SP3110
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(28.7181 mm, 174.9955 mm): Footprint SP1411
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(37.7700 mm, 212.1455 mm): Footprint SP17-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(57.2345 mm, 212.5901 mm): Footprint SP1611
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(91.4447 mm, 56.3427 mm): Footprint SP610
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(105.0650 mm, 79.1911 mm): Footprint SP411
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(160.0000 mm, 177.0000 mm): Footprint Q1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(64.0087 mm, 83.3294 mm): Footprint SP910
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(38.6183 mm, 103.9179 mm): Footprint SP1010
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(127.3296 mm, 257.0457 mm): Footprint SP2811
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(38.6028 mm, 216.3131 mm): Footprint SP1711
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(15.8960 mm, 160.3444 mm): Footprint SP15-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(262.8125 mm, 220.1748 mm): Footprint SP3511
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(165.6090 mm, 30.4320 mm): Footprint SP210
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(165.6090 mm, 30.4320 mm): Footprint SP211
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(256.6809 mm, 165.0942 mm): Footprint SP2110
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(42.9822 mm, 238.2298 mm): Footprint SP19-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(234.5648 mm, 197.4859 mm): Footprint SP32-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(156.0000 mm, 134.0000 mm): Footprint D3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(7.8333 mm, 137.4971 mm): Footprint J13
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(44.4282 mm, 153.5303 mm): Footprint SP1211
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(161.0000 mm, 137.5000 mm): Footprint C10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(29.0960 mm, 142.3088 mm): Footprint SP1310
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(260.3612 mm, 66.2775 mm): Footprint SP2710
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(151.0000 mm, 147.5000 mm): Footprint R8
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(123.5615 mm, 73.1128 mm): Footprint SP5-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(62.4467 mm, 238.6745 mm): Footprint SP1811
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(65.1687 mm, 102.2940 mm): Footprint SP810
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(142.0000 mm, 169.5000 mm): Footprint C12
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(259.7113 mm, 92.8696 mm): Footprint SP2511
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(240.7170 mm, 92.4054 mm): Footprint SP2411
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(147.4049 mm, 274.4969 mm): Footprint SP3010
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(275.6407 mm, 196.5794 mm): Footprint J18
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(208.2972 mm, 34.9068 mm): Footprint J10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(246.6406 mm, 148.9637 mm): Footprint SP2011
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(123.5615 mm, 73.1128 mm): Footprint SP5-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(166.9716 mm, 34.4576 mm): Footprint SP2-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(183.6060 mm, 24.3403 mm): Footprint SP311
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(151.0000 mm, 130.5000 mm): Footprint R2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(246.6406 mm, 148.9637 mm): Footprint SP2010
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(178.0000 mm, 120.5000 mm): Footprint J2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(65.1687 mm, 102.2940 mm): Footprint SP811
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(145.0000 mm, 143.0000 mm): Footprint L1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(93.6209 mm, 59.9933 mm): Footprint SP6-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(137.0000 mm, 126.0000 mm): Footprint SW1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(140.0000 mm, 136.0000 mm): Footprint R3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(149.0000 mm, 139.5000 mm): Footprint C5
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(151.0000 mm, 152.0000 mm): Footprint R7
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(121.3853 mm, 69.4623 mm): Footprint SP510
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(134.1225 mm, 51.7699 mm): Footprint J11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(253.8895 mm, 195.1161 mm): Footprint SP3310
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(134.9398 mm, 288.8364 mm): Footprint SP3111
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(243.0325 mm, 151.2096 mm): Footprint SP20-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(124.1221 mm, 254.2575 mm): Footprint SP28-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(259.6074 mm, 97.1183 mm): Footprint SP25-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(155.5000 mm, 162.5000 mm): Footprint R6
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(69.4107 mm, 102.0345 mm): Footprint SP8-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(31.2282 mm, 171.5659 mm): Footprint SP14-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(111.6570 mm, 268.5970 mm): Footprint SP29-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(42.8604 mm, 103.6584 mm): Footprint SP10-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(265.6151 mm, 137.1531 mm): Footprint SP22-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(121.3853 mm, 69.4623 mm): Footprint SP511
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(142.0000 mm, 164.0000 mm): Footprint U4
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(93.6209 mm, 59.9933 mm): Footprint SP6-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(68.2508 mm, 83.0700 mm): Footprint SP9-10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(274.6145 mm, 177.4894 mm): Footprint J15
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(136.0000 mm, 163.0000 mm): Footprint SW2
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(109.9411 mm, 50.2645 mm): Footprint SP7-11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(44.4282 mm, 153.5303 mm): Footprint SP1210
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(168.0000 mm, 150.0000 mm): Footprint U2
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

@@ -1,0 +1,73 @@
+G04 #@! TF.GenerationSoftware,KiCad,Pcbnew,7.0.11+dfsg-1build4*
+G04 #@! TF.CreationDate,2026-12-03T13:44:55+00:00*
+G04 #@! TF.ProjectId,platform_2,706c6174-666f-4726-9d5f-322e6b696361,rev?*
+G04 #@! TF.SameCoordinates,Original*
+G04 #@! TF.FileFunction,Soldermask,Top*
+G04 #@! TF.FilePolarity,Negative*
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 7.0.11+dfsg-1build4) date 2026-12-03 13:44:55*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+G04 Aperture macros list*
+%AMRotRect*
+0 Rectangle, with rotation*
+0 The origin of the aperture is its center*
+0 $1 length*
+0 $2 width*
+0 $3 Rotation angle, in degrees counterclockwise*
+0 Add horizontal line*
+21,1,$1,$2,0,0,$3*%
+G04 Aperture macros list end*
+%ADD10RotRect,10.000000X1.600000X38.095945*%
+%ADD11RotRect,10.000000X1.600000X100.552899*%
+%ADD12RotRect,10.000000X1.600000X84.491159*%
+%ADD13R,1.600000X10.000000*%
+%ADD14RotRect,10.000000X1.600000X98.160693*%
+G04 APERTURE END LIST*
+D10*
+G04 #@! TO.C,SP0-1*
+X216909179Y-146260142D03*
+G04 #@! TD*
+D11*
+G04 #@! TO.C,SP31*
+X207665936Y-174088265D03*
+G04 #@! TD*
+G04 #@! TO.C,SP3-1*
+X211844053Y-173309907D03*
+G04 #@! TD*
+D12*
+G04 #@! TO.C,SP1-1*
+X209821306Y-121941605D03*
+G04 #@! TD*
+D10*
+G04 #@! TO.C,SP01*
+X214287013Y-142915482D03*
+G04 #@! TD*
+D13*
+G04 #@! TO.C,SP5-1*
+X157125000Y-130000000D03*
+G04 #@! TD*
+G04 #@! TO.C,SP4-1*
+X164125000Y-150000000D03*
+G04 #@! TD*
+G04 #@! TO.C,SP6-1*
+X157125000Y-170000000D03*
+G04 #@! TD*
+G04 #@! TO.C,SP41*
+X159875000Y-150000000D03*
+G04 #@! TD*
+D14*
+G04 #@! TO.C,SP2-1*
+X163001007Y-217515970D03*
+G04 #@! TD*
+G04 #@! TO.C,SP21*
+X158794043Y-218119257D03*
+G04 #@! TD*
+D12*
+G04 #@! TO.C,SP11*
+X205590935Y-121533608D03*
+G04 #@! TD*
+M02*

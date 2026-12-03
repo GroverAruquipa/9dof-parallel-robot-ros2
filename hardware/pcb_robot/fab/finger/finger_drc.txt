@@ -1,0 +1,16 @@
+** Drc report for /home/user/9dof-parallel-robot-ros2/hardware/pcb_robot/fab/finger/finger.kicad_pcb **
+** Created on 2026-12-03 13:44:53 **
+
+** Found 2 DRC violations **
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(150.0000 mm, 151.6000 mm): Footprint SP1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(150.0000 mm, 151.6000 mm): Footprint SP0
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

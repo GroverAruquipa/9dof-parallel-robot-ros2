@@ -1,0 +1,10 @@
+** Drc report for /home/user/9dof-parallel-robot-ros2/hardware/pcb_robot/fab/crank/crank.kicad_pcb **
+** Created on 2026-12-03 13:44:50 **
+
+** Found 0 DRC violations **
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

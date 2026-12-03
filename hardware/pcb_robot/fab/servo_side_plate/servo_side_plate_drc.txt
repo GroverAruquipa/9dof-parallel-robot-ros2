@@ -1,0 +1,57 @@
+** Drc report for /home/user/9dof-parallel-robot-ros2/hardware/pcb_robot/fab/servo_side_plate/servo_side_plate.kicad_pcb **
+** Created on 2026-12-03 13:44:49 **
+
+** Found 14 DRC violations **
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(177.0000 mm, 148.4000 mm): Footprint SP10
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(178.0000 mm, 101.3700 mm): Footprint H5
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(158.0000 mm, 148.4000 mm): Footprint SP00
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(158.0000 mm, 148.4000 mm): Footprint SP01
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(146.8000 mm, 144.5000 mm): Footprint H1
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(157.0000 mm, 101.3700 mm): Footprint H4
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(177.0000 mm, 148.4000 mm): Footprint SP11
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(188.4000 mm, 119.0000 mm): Footprint H3
+[lib_footprint_issues]: The current configuration does not include the library ''.
+    Local override; Severity: warning
+    @(188.4000 mm, 108.0000 mm): Footprint H2
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(190.4470 mm, 149.9928 mm): Line on Edge.Cuts
+    @(185.0000 mm, 150.0000 mm): Line on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(149.8146 mm, 127.7700 mm): Line on Edge.Cuts
+    @(150.0000 mm, 104.7700 mm): Line on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(172.0000 mm, 150.0000 mm): Line on Edge.Cuts
+    @(150.0000 mm, 150.0000 mm): Line on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(150.5000 mm, 127.7198 mm): Line on Edge.Cuts
+    @(150.0000 mm, 114.7700 mm): Circle on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(150.5000 mm, 127.7198 mm): Line on Edge.Cuts
+    @(185.0000 mm, 104.7700 mm): Line on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

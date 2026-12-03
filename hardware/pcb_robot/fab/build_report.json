@@ -1,0 +1,29 @@
+{
+ "base": {
+  "route_failures": {},
+  "drc": "violations: {'silk_overlap': 39, 'silk_over_copper': 20} unconnected: 0",
+  "controller_angle": 0.0,
+  "controller_offset": 32.0
+ },
+ "servo_side_plate": {
+  "drc": "violations: {'silk_edge_clearance': 5} unconnected: 0"
+ },
+ "crank": {
+  "drc": "violations: {} unconnected: 0"
+ },
+ "stud_tab": {
+  "drc": "violations: {} unconnected: 0"
+ },
+ "joint_tab": {
+  "drc": "violations: {'silk_over_copper': 1} unconnected: 0"
+ },
+ "finger": {
+  "drc": "violations: {} unconnected: 0"
+ },
+ "platform_1": {
+  "drc": "violations: {'silk_over_copper': 3, 'silk_edge_clearance': 3} unconnected: 0"
+ },
+ "platform_2": {
+  "drc": "violations: {'silk_over_copper': 3, 'silk_edge_clearance': 5} unconnected: 0"
+ }
+}

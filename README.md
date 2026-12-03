@@ -117,6 +117,15 @@ colcon test && colcon test-result --verbose
 Inverse and forward kinematics against the CAD model, Jacobians against finite
 differences, the Cartesian controller and the showcase trajectory.
 
+## PCB version (servos, ready to order)
+
+[`hardware/pcb_robot`](hardware/pcb_robot) holds a desktop 5RSS-S-4RSS version
+of the robot whose structure is made of FR4 boards: nine STS3215 serial bus
+servos with cranks, an ESP32-S3 controller on the base board, and Gerber, BOM
+and CPL files ready for JLCPCB.
+
+![PCB version of the robot](hardware/pcb_robot/docs/robot_poses.png)
+
 ## How to cite
 
 If you use this work, please cite:
