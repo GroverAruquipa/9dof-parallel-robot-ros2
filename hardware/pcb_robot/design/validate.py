@@ -100,7 +100,7 @@ def draw(ax, x, title):
 fig = plt.figure(figsize=(12, 5.4))
 g = np.radians(25)
 poses = [(rob.home, 'home, gripper closed'),
-         (rob.home + np.r_[0, 0, 0, 0, -g / 2, 0, 0, g / 2, 0], 'gripper open 25 deg'),
+         (rob.home + np.r_[0, 0, 0, 0, g / 2, 0, 0, -g / 2, 0], 'gripper open 25 deg'),
          (rob.home + np.r_[15, -10, -10, np.radians(12), 0, np.radians(-10), np.radians(12), 0, np.radians(-10)],
           'translation + common rotation')]
 for k, (xx, tt) in enumerate(poses):

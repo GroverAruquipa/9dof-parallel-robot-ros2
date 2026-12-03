@@ -55,17 +55,19 @@ Main dimensions (mm): R_s = 98.0, h_s = 35.2, c = 31.7, l = 155.3,
 r_p = 69.0, home height 193.4, base board diameter 332.
 
 Workspace set used for the checks: translations of +/-20 mm in x and y and
-+/-15 mm in z, common rotations of +/-15 deg about each axis, gripper opening
-from -10 to 30 deg, and grasp combined with tilt.
++/-15 mm in z, common rotations of +/-15 deg about each axis, gripper from
+10 deg closed to 30 deg open, and grasp combined with tilt. The gripper angle
+g = b2 - a2 opens the fingers when negative: they are 10 mm apart at g = 0 and
+about 33 mm apart at g = -25 deg.
 
 | Result over the workspace set | Value |
 |---|---|
 | All poses reachable | yes |
-| Smallest crank angle margin | 13.1 deg |
-| Largest ball-link misalignment (crank / platform) | 23.7 / 17.7 deg |
-| Smallest distance between cranks / between rods | 44 / 21.1 mm |
-| Smallest 1/cond(J) | 0.015 |
-| Largest servo torque (static load case below) | 0.40 N m |
+| Smallest crank angle margin | 16.3 deg |
+| Largest ball-link misalignment (crank / platform) | 23.7 / 17.9 deg |
+| Smallest distance between cranks / between rods | 44 / 21.0 mm |
+| Smallest 1/cond(J) | 0.013 |
+| Largest servo torque (static load case below) | 0.45 N m |
 | FK(IK(x)) error | 3e-12 mm |
 | J, K against finite differences | 5e-10 (relative) |
 

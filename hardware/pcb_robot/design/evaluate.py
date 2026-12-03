@@ -41,14 +41,15 @@ def workspace(home_z):
             x = [0, 0, home_z, 0, 0, 0, 0, 0, 0]
             x[3 + axis] = x[6 + axis] = ang * DEG
             poses.append(x)
-    # gripper: relative rotation about y, fingers open by g = b2 - a2
-    for g in (-10, 0, 10, 20, 30):
+    # gripper: relative rotation about y, g = b2 - a2; g < 0 opens the fingers
+    # (10 mm apart at g = 0, about 33 mm at g = -25 deg)
+    for g in (10, 0, -10, -20, -30):
         for dz in (-10, 0, 10):
             poses.append([0, 0, home_z + dz, 0, -g / 2 * DEG, 0, 0, g / 2 * DEG, 0])
     # grasp combined with a common tilt
     for ang in (-10, 10):
         for axis in (0, 2):
-            x = [0, 0, home_z, 0, -10 * DEG, 0, 0, 10 * DEG, 0]
+            x = [0, 0, home_z, 0, 10 * DEG, 0, 0, -10 * DEG, 0]
             x[3 + axis] += ang * DEG
             x[6 + axis] += ang * DEG
             poses.append(x)
